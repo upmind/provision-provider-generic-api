@@ -19,7 +19,7 @@ This provision category contains common functions which should cover the lifecyc
 
 ## Requirements
 
-- PHP 8.3, 8.4 or 8.5
+- PHP 8.4 or 8.5
 - [upmind/provision-provider-base](https://packagist.org/packages/upmind/provision-provider-base) v5
 
 ## Installation

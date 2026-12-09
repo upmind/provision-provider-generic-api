@@ -1,6 +1,6 @@
 # Development Environment
 
-This project includes a Docker-based PHP development environment that can run PHP 8.3, PHP 8.4 or PHP 8.5.
+This project includes a Docker-based PHP development environment that can run PHP 8.4 or PHP 8.5.
 
 ## Requirements
 
@@ -9,7 +9,6 @@ This project includes a Docker-based PHP development environment that can run PH
 
 ## Available PHP Versions
 
-- `8.3` (service: `php83`)
 - `8.4` (service: `php84`)
 - `8.5` (service: `php85`)
 
@@ -18,8 +17,6 @@ This project includes a Docker-based PHP development environment that can run PH
 Use the version shortcuts:
 
 ```bash
-make up83
-# or
 make up84
 # or
 make up85
@@ -28,7 +25,6 @@ make up85
 Or specify a version directly:
 
 ```bash
-make up PHP_VERSION=8.3
 make up PHP_VERSION=8.4
 make up PHP_VERSION=8.5
 ```
@@ -44,7 +40,6 @@ make shell
 If more than one PHP container is running, specify a version explicitly:
 
 ```bash
-make shell PHP_VERSION=8.3
 make shell PHP_VERSION=8.4
 make shell PHP_VERSION=8.5
 ```
@@ -53,9 +48,9 @@ make shell PHP_VERSION=8.5
 
 ```bash
 make ps
-make logs PHP_VERSION=8.3
-make php PHP_VERSION=8.3
-make stop PHP_VERSION=8.3
+make logs PHP_VERSION=8.4
+make php PHP_VERSION=8.4
+make stop PHP_VERSION=8.4
 make down
 ```
 
@@ -70,6 +65,6 @@ make help
 ## Notes
 
 - The repository root is mounted to `/workspace` in each container.
-- If `PHP_VERSION` is not provided, `8.3` is used by default.
+- If `PHP_VERSION` is not provided, `8.4` is used by default.
 - Development images include `composer`, `git`, `unzip`, and the PHP `zip` extension.
-- Rebuild after changing `Dockerfile` (for example, `make build83`, `make build84` or `make build85`).
+- Rebuild after changing `Dockerfile` (for example, `make build84` or `make build85`).
